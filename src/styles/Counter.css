@@ -1,0 +1,42 @@
+.counterpg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;          
+}
+.ccountainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    width: 300px;
+    height: 60vh;
+    border-radius: 20px;
+    padding: 30px 20px;
+}
+.Display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 120px;
+    margin-bottom: 35px;
+    background-color: white;
+    border-radius: 15px;
+}
+.btns {
+  display: flex;
+  gap: 15px;
+}
+
+.btns button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: white;
+  background-color: black;
+}  
